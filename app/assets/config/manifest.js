@@ -1,3 +1,3 @@
-//= link_tree ../images
-//= link_directory ../javascripts .js
-//= link_directory ../stylesheets .css
+//= link_tree app/assets/images
+//= link_directory app/assets/config/javascripts.js
+//= link_directory app/assets/stylesheets
